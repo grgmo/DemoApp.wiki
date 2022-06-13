@@ -1,3 +1,1 @@
-Test
-
-This is sidebar
+[Test](https://github.com/grgmo/DemoApp/wiki/Sidebar-content)
